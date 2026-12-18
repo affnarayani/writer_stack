@@ -286,7 +286,7 @@ def run():
             f"The JSON structure must match this layout exactly (the 'p_cta' key position is flexible but must be placed naturally between your content paragraphs):\n"
             f"{{\n"
             f'  "title": "{topic}",\n'
-            f'  "subtitle": "A compelling subtitle that expands on the title and draws the reader in...",\n'
+            f'  "subtitle": "A compelling subtitle that expands on the title and draws the reader in maximum 100 characters or 15 words strictly...",\n'
             f'  "p1": "Paragraph 1 content...",\n'
             f'  "p2": "Paragraph 2 content...",\n'
             f'  ... \n'
